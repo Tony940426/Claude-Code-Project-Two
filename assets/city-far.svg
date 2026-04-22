@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="220" viewBox="0 0 1200 220" preserveAspectRatio="none">
+  <g fill="#1a0a3d">
+    <rect x="0" y="80" width="60" height="140"/>
+    <rect x="60" y="120" width="40" height="100"/>
+    <rect x="100" y="60" width="80" height="160"/>
+    <rect x="180" y="100" width="50" height="120"/>
+    <rect x="230" y="40" width="70" height="180"/>
+    <rect x="300" y="90" width="60" height="130"/>
+    <rect x="360" y="70" width="50" height="150"/>
+    <rect x="410" y="110" width="80" height="110"/>
+    <rect x="490" y="50" width="60" height="170"/>
+    <rect x="550" y="100" width="70" height="120"/>
+    <rect x="620" y="80" width="50" height="140"/>
+    <rect x="670" y="40" width="60" height="180"/>
+    <rect x="730" y="120" width="40" height="100"/>
+    <rect x="770" y="60" width="80" height="160"/>
+    <rect x="850" y="90" width="60" height="130"/>
+    <rect x="910" y="70" width="70" height="150"/>
+    <rect x="980" y="110" width="50" height="110"/>
+    <rect x="1030" y="50" width="80" height="170"/>
+    <rect x="1110" y="100" width="60" height="120"/>
+    <rect x="1170" y="80" width="30" height="140"/>
+  </g>
+  <g fill="#ff2bd6" opacity="0.5">
+    <rect x="120" y="80" width="3" height="3"/>
+    <rect x="260" y="60" width="3" height="3"/>
+    <rect x="500" y="70" width="3" height="3"/>
+    <rect x="690" y="60" width="3" height="3"/>
+    <rect x="800" y="80" width="3" height="3"/>
+    <rect x="1050" y="70" width="3" height="3"/>
+  </g>
+  <g fill="#00f0ff" opacity="0.5">
+    <rect x="35" y="100" width="3" height="3"/>
+    <rect x="320" y="110" width="3" height="3"/>
+    <rect x="600" y="120" width="3" height="3"/>
+    <rect x="930" y="90" width="3" height="3"/>
+    <rect x="1130" y="120" width="3" height="3"/>
+  </g>
+</svg>
